@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+
+
+
+
+:root { --max-w: 1440px; }
+.container { max-width: var(--max-w); margin: 0 auto; padding: 24px; box-sizing: border-box; }
+.card { background: white; border-radius: 12px; box-shadow: 0 6px 20px rgba(2,6,23,0.06); padding: 16px; }
+.status-open { background:#ecfdf5; color:#065f46; padding:6px 10px; border-radius:999px; }
+.status-in_progress { background:#fff7ed; color:#92400e; padding:6px 10px; border-radius:999px; }
+.status-closed { background:#f3f4f6; color:#374151; padding:6px 10px; border-radius:999px; }
